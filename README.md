@@ -1,9 +1,8 @@
 # TIDEBOUND LEDGER — every card you play floods one lane and drains another, so winning a lane can drown your own hand: 768 unique cards, 48 rival captains, 36 campaign duels, 6 modes
 
-![competition](https://img.shields.io/badge/competition-best--card--game--20261218--0000-14524a)
-![repo](https://img.shields.io/badge/repo-makefun--tidebound--ledger-f2b544)
-![cards](https://img.shields.io/badge/unique%20cards-768-0a3a42)
-![license](https://img.shields.io/badge/license-MIT-blue)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/rengorengoku-a11y/makefun-tidebound-ledger/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/rengorengoku-a11y/makefun-tidebound-ledger/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A complete browser card game in one brass-and-deepwater ledger theme. No build step, no
 network, no external dependencies — open `game/index.html` in desktop Chrome and play.
